@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ===== Smart Parking : projet =====
+# Secrets ESP32 (garder le modèle .example)
+firmware/secrets.h
+!firmware/secrets.example.h
+
+# Dashboard : comptes, config, audit
+security/
+
+# Données
+feeds.csv
+Smart_Parking_1M.csv
+
+# Modèles générés par le notebook
+artifacts/*.joblib
+artifacts/*.sha256
