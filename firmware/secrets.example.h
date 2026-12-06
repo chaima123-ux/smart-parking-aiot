@@ -3,7 +3,7 @@
 #ifndef SECRETS_H
 #define SECRETS_H
 
-#define MQTT_USERNAME "smartparking_esp32"
+#define MQTT_USERNAME "smartparking"
 #define MQTT_PASSWORD "CHANGE_ME"
 
 #endif
