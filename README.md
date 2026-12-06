@@ -56,7 +56,7 @@ pip install paho-mqtt requests python-dotenv cryptography streamlit plotly panda
 
 Les secrets ne sont **jamais** dans le code ni dans Git.
 
-1. **Passerelle et dashboard** : `cp .env.example .env` puis remplir (`AES_KEY`, `MQTT_*`, `THINGSPEAK_API_KEY`, `THINGSPEAK_CHANNEL`, `THINGSPEAK_READ_KEY`).
+1. **Passerelle et dashboard** : `cp .env.example .env` puis remplir (`AES_KEY`, `MQTT_USERNAME`, `MQTT_PASSWORD`, `THINGSPEAK_API_KEY`, `THINGSPEAK_CHANNEL`, `THINGSPEAK_READ_KEY`).
 2. **ESP32** : copier `firmware/secrets.example.h` en `firmware/secrets.h` (Wi-Fi, compte MQTT, même clé AES que `AES_KEY`).
 
 ## Exécution
