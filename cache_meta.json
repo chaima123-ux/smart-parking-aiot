@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "data_file": "Smart_Parking_1M.csv",
+    "data_size": 81253245,
+    "horizons": [
+      20,
+      60,
+      120,
+      300
+    ],
+    "n_sel": 300000,
+    "cv": 3,
+    "code": "1M-v2"
+  },
+  "trained_at": "2026-12-06T08:33:28.651197+00:00",
+  "sha256": "cc3f3838a5e572e6bc908347cf037c899a741ffc51f3c653bf42c07281fae483"
+}
